@@ -1,0 +1,5 @@
+venv/
+__pysache__/
+*.pyc
+db.sqlite3
+.vscode/
