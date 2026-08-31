@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios</title>
+</head>
+<body>
+    <h1>Servicios</h1>
+    <ul>
+        {% for servicio in servicios %}
+            <li>
+                {{ servicio.nombre }} - Precio: {{ servicio.precio }} - Duración: {{ servicio.duracion_min }} min
+            </li>
+        {% empty %}
+            <li>No hay servicios disponibles.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

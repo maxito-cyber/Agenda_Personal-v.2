@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Citas pendientes</title>
+</head>
+<body>
+    <h1>Citas pendientes</h1>
+
+    {% if mensaje %}
+        <p>{{ mensaje }}</p>
+    {% else %}
+        <p><strong>Total pendientes:</strong> {{ total_pendientes }}</p>
+        <ul>
+            {% for cita in citas %}
+                <li>
+                    {{ cita.cliente }} - {{ cita.servicio }} - {{ cita.get_estado_display }}
+                </li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios con IVA</title>
+</head>
+<body>
+    <h1>Servicios con IVA</h1>
+    <ul>
+        {% for servicio in servicios %}
+            <li>
+                {{ servicio.nombre }} - Precio: {{ servicio.precio }} - Precio con IVA: {{ servicio.precio_con_iva }}
+            </li>
+        {% empty %}
+            <li>No hay servicios disponibles.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
